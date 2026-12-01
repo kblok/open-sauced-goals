@@ -2,60 +2,60 @@
   {
     "full_name": "Aaronontheweb/dotnet-slopwatch",
     "stargazers_count": 153,
-    "open_issues_count": 14,
+    "open_issues_count": 16,
     "forks_count": 2
   },
   {
     "full_name": "belav/csharpier",
-    "stargazers_count": 2366,
-    "open_issues_count": 96,
+    "stargazers_count": 2370,
+    "open_issues_count": 92,
     "forks_count": 165
   },
   {
     "full_name": "puppeteer/puppeteer",
-    "stargazers_count": 95912,
-    "open_issues_count": 190,
-    "forks_count": 9603
+    "stargazers_count": 95921,
+    "open_issues_count": 199,
+    "forks_count": 9607
   },
   {
     "full_name": "xcodebeast/flashwright",
-    "stargazers_count": 378,
+    "stargazers_count": 397,
     "open_issues_count": 1,
     "forks_count": 9
   },
   {
     "full_name": "Arcenox-co/TickerQ",
-    "stargazers_count": 3630,
+    "stargazers_count": 3629,
     "open_issues_count": 10,
     "forks_count": 220
   },
   {
     "full_name": "lightpanda-io/browser",
-    "stargazers_count": 42624,
-    "open_issues_count": 82,
-    "forks_count": 2159
+    "stargazers_count": 42786,
+    "open_issues_count": 98,
+    "forks_count": 2165
   },
   {
     "full_name": "petekp/inbox",
-    "stargazers_count": 137,
-    "open_issues_count": 73,
-    "forks_count": 11
+    "stargazers_count": 143,
+    "open_issues_count": 29,
+    "forks_count": 12
   },
   {
     "full_name": "callstack/agent-device",
-    "stargazers_count": 5524,
-    "open_issues_count": 156,
-    "forks_count": 430
+    "stargazers_count": 5570,
+    "open_issues_count": 171,
+    "forks_count": 436
   },
   {
-    "full_name": "codewithmukesh/dotnet-claude-kit",
-    "stargazers_count": 852,
-    "open_issues_count": 5,
-    "forks_count": 185
+    "full_name": "codewithmukesh/dotnet-agent-kit",
+    "stargazers_count": 856,
+    "open_issues_count": 1,
+    "forks_count": 188
   },
   {
     "full_name": "RageAgainstThePixel/ElevenLabs-DotNet",
-    "stargazers_count": 99,
+    "stargazers_count": 100,
     "open_issues_count": 11,
     "forks_count": 31
   },
@@ -67,43 +67,43 @@
   },
   {
     "full_name": "wfzyx/von",
-    "stargazers_count": 919,
+    "stargazers_count": 917,
     "open_issues_count": 0,
     "forks_count": 74
   },
   {
     "full_name": "browser-use/jev-ultrafast",
-    "stargazers_count": 24764,
-    "open_issues_count": 207,
-    "forks_count": 1904
+    "stargazers_count": 24810,
+    "open_issues_count": 212,
+    "forks_count": 1905
   },
   {
     "full_name": "CapSoftware/Cap",
-    "stargazers_count": 25655,
-    "open_issues_count": 468,
-    "forks_count": 2441
+    "stargazers_count": 25824,
+    "open_issues_count": 504,
+    "forks_count": 2473
   },
   {
     "full_name": "browser-use/browser-use-pi",
-    "stargazers_count": 487,
-    "open_issues_count": 9,
+    "stargazers_count": 488,
+    "open_issues_count": 7,
     "forks_count": 26
   },
   {
     "full_name": "stablyai/orca",
-    "stargazers_count": 140515,
-    "open_issues_count": 10061,
-    "forks_count": 8987
+    "stargazers_count": 147437,
+    "open_issues_count": 10707,
+    "forks_count": 9453
   },
   {
     "full_name": "get-bb/bb",
-    "stargazers_count": 6071,
-    "open_issues_count": 962,
-    "forks_count": 868
+    "stargazers_count": 6228,
+    "open_issues_count": 966,
+    "forks_count": 882
   },
   {
     "full_name": "gautamkrishnar/blog-post-workflow",
-    "stargazers_count": 3455,
+    "stargazers_count": 3457,
     "open_issues_count": 0,
     "forks_count": 287
   },
@@ -121,7 +121,7 @@
   },
   {
     "full_name": "microsoft/CUAWright",
-    "stargazers_count": 6107,
+    "stargazers_count": 6111,
     "open_issues_count": 54,
     "forks_count": 390
   },
@@ -133,9 +133,9 @@
   },
   {
     "full_name": "a2aproject/a2a-js",
-    "stargazers_count": 661,
-    "open_issues_count": 80,
-    "forks_count": 189
+    "stargazers_count": 662,
+    "open_issues_count": 78,
+    "forks_count": 190
   },
   {
     "full_name": "gregorygold/mabl-ai-agents",
@@ -145,9 +145,9 @@
   },
   {
     "full_name": "ChromeDevTools/chrome-devtools-mcp",
-    "stargazers_count": 59508,
-    "open_issues_count": 114,
-    "forks_count": 4897
+    "stargazers_count": 59978,
+    "open_issues_count": 110,
+    "forks_count": 4837
   },
   {
     "full_name": "worldnine/url-opener",
@@ -163,20 +163,20 @@
   },
   {
     "full_name": "colinhacks/zod",
-    "stargazers_count": 44444,
-    "open_issues_count": 133,
-    "forks_count": 2379
+    "stargazers_count": 44529,
+    "open_issues_count": 135,
+    "forks_count": 2396
   },
   {
     "full_name": "harness/mcp-server",
     "stargazers_count": 118,
-    "open_issues_count": 16,
+    "open_issues_count": 22,
     "forks_count": 103
   },
   {
     "full_name": "alumnium-hq/alumnium",
-    "stargazers_count": 1026,
-    "open_issues_count": 19,
+    "stargazers_count": 1027,
+    "open_issues_count": 17,
     "forks_count": 105
   }
 ]
