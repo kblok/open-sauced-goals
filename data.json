@@ -2,31 +2,31 @@
   {
     "full_name": "microsoft/playwright-dotnet",
     "stargazers_count": 3038,
-    "open_issues_count": 22,
+    "open_issues_count": 16,
     "forks_count": 313
   },
   {
     "full_name": "MicrosoftDocs/edge-developer",
     "stargazers_count": 458,
-    "open_issues_count": 22,
+    "open_issues_count": 23,
     "forks_count": 559
   },
   {
     "full_name": "microsoft/playwright",
-    "stargazers_count": 102039,
-    "open_issues_count": 36,
-    "forks_count": 7117
+    "stargazers_count": 102291,
+    "open_issues_count": 52,
+    "forks_count": 7138
   },
   {
     "full_name": "puppeteer/puppeteer",
-    "stargazers_count": 95944,
-    "open_issues_count": 202,
-    "forks_count": 9611
+    "stargazers_count": 95963,
+    "open_issues_count": 203,
+    "forks_count": 9607
   },
   {
     "full_name": "open-sauced/open-sauced",
     "stargazers_count": 946,
     "open_issues_count": 0,
-    "forks_count": 1176
+    "forks_count": 1175
   }
 ]
